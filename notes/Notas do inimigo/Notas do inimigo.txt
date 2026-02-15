@@ -1,0 +1,11 @@
+** Movimentação Aleatoria do Inimigo **
+
+1- Criar a animação do inimigo, andar para as 4 direções	- check
+2- Fazer ele mudar de direção de tempos em tempos			- check
+3- Fazer com ande na mesma direção que esta olhando.		- check
+
+
+** Seguir o player **
+1- Seguir o player quando ele se aproximar
+2- Aumentar a velocidade quando seguir o inimigo
+3- Parar quando o player estiver a uma certa distancia mais longe
